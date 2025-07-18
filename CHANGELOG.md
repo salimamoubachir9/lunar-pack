@@ -4,3 +4,4 @@
 - 2025-07-12: wire up wallet connect
 - 2025-07-13: optimize tokenURI loop
 - 2025-07-18: tweak gas limits in config
+- 2025-07-18: wire up wallet connect
