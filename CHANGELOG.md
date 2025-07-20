@@ -9,3 +9,4 @@
 - 2025-07-19: document deployment steps
 - 2025-07-20: reduce contract size
 - 2025-07-20: bump dependency versions
+- 2025-07-20: fix mint logic edge case
