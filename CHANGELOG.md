@@ -11,3 +11,4 @@
 - 2025-07-20: bump dependency versions
 - 2025-07-20: fix mint logic edge case
 - 2025-07-23: document deployment steps
+- 2025-07-25: fix mint logic edge case
